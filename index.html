@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pen</title>
+  </head>
+  <body>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aprendendo Coreano com Luiza Helena</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&family=Nunito:wght@400;600;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div id="app-container" class="light-mode">
+    
+    <header class="app-header">
+      <div class="header-left">
+        <i class="fa-solid fa-graduation-cap app-logo-icon"></i>
+        <span class="app-title">한국어 1-1</span>
+      </div>
+      <div class="header-right">
+        <button id="btn-audio-toggle" class="btn-circle" title="Mudar Áudio">
+          <i class="fa-solid fa-music"></i>
+        </button>
+        <div class="user-stats">
+          <div class="stat-item" title="Nível de Progresso">
+            <i class="fa-solid fa-star text-star"></i>
+            <span id="txt-progresso-total">0%</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main id="screen-viewport">
+      
+      <section id="screen-home" class="app-screen active">
+        <div class="hero-banner">
+          <div class="hero-chibi-container">
+            <div class="chibi-avatar" id="main-chibi-home">
+              <div class="chibi-hair-back"></div>
+              <div class="chibi-body">
+                <div class="chibi-outfit" id="home-outfit"></div>
+              </div>
+              <div class="chibi-head">
+                <div class="chibi-blush"></div>
+                <div class="chibi-eyes"><div class="pupil"></div><div class="pupil"></div></div>
+                <div class="chibi-hair-front"></div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-text">
+            <h2>Aprendendo Coreano com Luiza Helena</h2>
+            <p>Sua jornada premium do alfabeto básico às expressões cotidianas!</p>
+          </div>
+        </div>
+
+        <div class="chapters-grid-container">
+          <h3 class="section-title">Sua Jornada de Aprendizado</h3>
+          <div class="chapters-grid" id="chapters-list">
+            </div>
+        </div>
+      </section>
+
+      <section id="screen-lesson" class="app-screen">
+        <div class="lesson-progressbar-container">
+          <button id="btn-exit-lesson" class="btn-close-lesson"><i class="fa-solid fa-xmark"></i></button>
+          <div class="progress-bar-track">
+            <div id="lesson-progress-fill" class="progress-bar-fill"></div>
+          </div>
+          <div class="lives-counter">
+            <i class="fa-solid fa-heart text-heart"></i>
+            <span id="txt-lives">3</span>
+          </div>
+        </div>
+
+        <div class="chibi-stage">
+          <div class="chibi-avatar-stage" id="stage-chibi">
+            <div class="chibi-hair-back"></div>
+            <div class="chibi-body">
+              <div class="chibi-outfit" id="stage-outfit"></div>
+            </div>
+            <div class="chibi-head">
+              <div class="chibi-blush"></div>
+              <div class="chibi-eyes"><div class="pupil"></div><div class="pupil"></div></div>
+              <div class="chibi-hair-front"></div>
+            </div>
+          </div>
+          <div class="character-speech-bubble" id="character-bubble">
+            Vamos praticar juntos!
+          </div>
+        </div>
+
+        <div class="activity-card" id="activity-container">
+          </div>
+
+        <div class="lesson-footer">
+          <button id="btn-skip-activity" class="btn-secondary" style="display: none;">Não posso fazer agora</button>
+          <button id="btn-check-answer" class="btn-primary" disabled>Verificar Resposta</button>
+        </div>
+      </section>
+
+      <section id="screen-reward" class="app-screen">
+        <div class="reward-card glass-panel">
+          <div class="confetti-effect"></div>
+          <i class="fa-solid fa-trophy reward-icon-crown"></i>
+          <h2 id="reward-title">축하합니다! (Parabéns!)</h2>
+          <p id="reward-subtitle">Você concluiu o capítulo com excelência!</p>
+          
+          <div class="reward-stats-box">
+            <div class="r-stat">
+              <span class="label">Respostas Incorretas Salvas</span>
+              <span class="value" id="reward-saved-errors">0</span>
+            </div>
+            <div class="r-stat">
+              <span class="label">Pontos de Maestria</span>
+              <span class="value">+100 XP</span>
+            </div>
+          </div>
+
+          <button id="btn-reward-collect" class="btn-primary long-btn">Retornar à Jornada</button>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <audio id="bg-music-fallback" loop src="https://assets.codepen.io/25868/first_date_frad_instrumental.mp3" style="display:none;"></audio>
+</body>
+</html>
